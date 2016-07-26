@@ -1,0 +1,5 @@
+As state in the repository description, those scripts are intended for my personal computer and thus set variables accordingly to my personal informations. But, fear nothing if you want to use yourself this, here is what you have to replace with your own information:
+
+* [Git information](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/vars/main.yml)
+* [Notebook flag](https://github.com/rafamanzo/pcsetup/blob/master/wall-e.yml#L5)
+* Wifi toggle workaround flag
