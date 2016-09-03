@@ -3,3 +3,5 @@ As state in the repository description, those scripts are intended for my person
 * [Git information](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/vars/main.yml)
 * [Notebook flag](https://github.com/rafamanzo/pcsetup/blob/master/wall-e.yml#L5)
 * Wifi toggle workaround flag
+* [Printer driver](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/tasks/cups.yml#L14)
+  - It should not interfere with other printers setup, but you may wish to save its space
