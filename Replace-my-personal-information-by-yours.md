@@ -5,3 +5,6 @@ As state in the repository description, those scripts are intended for my person
 * Wifi toggle workaround flag
 * [Printer driver](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/tasks/cups.yml#L14)
   - It should not interfere with other printers setup, but you may wish to save its space
+* Encrypted files
+  - You should remove and [create](http://docs.ansible.com/ansible/playbooks_vault.html#creating-encrypted-files) new files accordingly to the structure to the `.sample` files at the same location
+    * `pcsetup/roles/common/vars/private_key.yml`
