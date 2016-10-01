@@ -8,3 +8,6 @@ As state in the repository description, those scripts are intended for my person
 * Encrypted files
   - You should remove and [create](http://docs.ansible.com/ansible/playbooks_vault.html#creating-encrypted-files) new files accordingly to the `.sample` files at the same location structure
     * `pcsetup/roles/common/vars/private_key.yml`
+* [`workspace` role](https://github.com/rafamanzo/pcsetup/tree/master/roles/workspace)
+  - It contains software relative to what I'm currently working
+  - Should change frequently
