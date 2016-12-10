@@ -11,7 +11,7 @@ As state in the repository description, those scripts are intended for my person
 * [`workspace` role](https://github.com/rafamanzo/pcsetup/tree/master/roles/workspace)
   - It contains software relative to what I'm currently working
   - Should change frequently
-  - Specially, you my not want to:
+  - Specially, you may not want to:
     * [clone my git submodules repository called `workspace`](https://github.com/rafamanzo/pcsetup/blob/master/roles/workspace/tasks/main.yml#L2)
     * install my [MSc's development dependencies](https://github.com/rafamanzo/pcsetup/blob/master/roles/workspace/tasks/msc_dependencies.yml)
 * [Locales](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/tasks/locale.yml)
