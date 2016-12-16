@@ -1,8 +1,11 @@
 As state in the repository description, those scripts are intended for my personal computer and thus set variables accordingly to my personal informations. But, fear nothing if you want to use yourself this, here is what you have to replace with your own information:
 
 * [Git information](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/vars/main.yml)
-* [Notebook flag](https://github.com/rafamanzo/pcsetup/blob/master/wall-e.yml#L5)
+* [Notebook flag](https://github.com/rafamanzo/pcsetup/blob/master/burn-e.yml#L5)
+  - `ps_ac_string` and `ps_bt_string` overrides the [assault](https://github.com/NuckChorris/assault/tree/master/awesomewm#configuration-options) defaults
 * Wifi toggle workaround flag
+  - You may need [it](https://github.com/rafamanzo/pcsetup/blob/deprecate_wall_e/wall-e.yml#L6) if your wifi toogle key does not work
+  - Deprecated together with WALL-E
 * [Printer driver](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/tasks/cups.yml#L14)
   - It should not interfere with other printers setup, but you may wish to save its space
 * Encrypted files
