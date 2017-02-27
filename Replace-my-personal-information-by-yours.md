@@ -20,3 +20,5 @@ As state in the repository description, those scripts are intended for my person
 * [Locales](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/tasks/locale.yml)
   - Here I set the main locale to enGB with ptBR as an alternative
   - The default keyboard layout is `br-abnt2` (the [AwesomeWM role](https://github.com/rafamanzo/pcsetup/blob/master/roles/awesomewm/templates/rc/menu.lua.j2#L13) enables to change it to `us` at runtime)
+* Redshift's manual [location](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/files/redshift.conf#L46)
+  - I live and work in São Paulo, but you might not or want something more complex like geoclue2
