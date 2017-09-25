@@ -22,3 +22,6 @@ As state in the repository description, those scripts are intended for my person
   - The default keyboard layout is `br-abnt2` (the [AwesomeWM role](https://github.com/rafamanzo/pcsetup/blob/master/roles/awesomewm/templates/rc/menu.lua.j2#L13) enables to change it to `us` at runtime)
 * Redshift's manual [location](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/files/redshift.conf#L46)
   - I live and work in São Paulo, but you might not or want something more complex like geoclue2
+* [SSH config](https://github.com/rafamanzo/pcsetup/blob/master/roles/ssh/files/config)
+  - It is set according to my preferences. Review it and modify!
+  
