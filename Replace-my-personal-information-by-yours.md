@@ -1,6 +1,6 @@
 As state in the repository description, those scripts are intended for my personal computer and thus set variables accordingly to my personal informations. But, fear nothing if you want to use yourself this, here is what you have to replace with your own information:
 
-* [Git information](https://github.com/rafamanzo/pcsetup/blob/master/roles/common/vars/main.yml)
+* [Git information](https://github.com/rafamanzo/pcsetup/blob/master/group_vars/all/git.yml)
 * [Notebook flag](https://github.com/rafamanzo/pcsetup/blob/master/burn-e.yml#L5)
   - `ps_ac_string` and `ps_bt_string` overrides the [assault](https://github.com/NuckChorris/assault/tree/master/awesomewm#configuration-options) defaults
 * Wifi toggle workaround flag
